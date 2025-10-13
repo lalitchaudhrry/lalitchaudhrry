@@ -22,8 +22,8 @@
 
 ###  About Me
 
-**Computer Science undergraduate (2022–26)** exploring the intersection **AI andd web applications**.  
-My journey revolves around the **MERN stack** and **Java**, where I enjoy combining logic, design, and creativity to deliver meaningful digital experiences.
+**Computer Science undergraduate (2022–26)** exploring the intersection of **AI and web applications** through the MERN stack and Java.  
+My journey comprises of **MERN stack** and **Java**, where I enjoy combining logic, design, and creativity to deliver meaningful digital experiences.
 
 -  Currently exploring **Generative AI** integrations in full-stack apps  
 -  Working on my **Smart Utility Dashboard** & **AI Chatbot** projects  
