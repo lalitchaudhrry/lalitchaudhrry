@@ -1,121 +1,66 @@
-<!-- 👋 Hi, I'm Lalit — GitHub Profile README -->
-
-<h1 align="center"> Hey, I'm Lalit Chaudhary</h1>
-<h3 align="center">Crafting intelligent web experiences with the MERN Stack & Java</h3>
-
-<p align="center">
-  <a href="mailto:lc7906798@gmail.com">
-    <img src="https://img.shields.io/badge/Email-lc7906798%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/lalit-chaudhrry">
-    <img src="https://img.shields.io/badge/LinkedIn-Lalit%20Chaudhary-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/lalitchaudhrry">
-    <img src="https://img.shields.io/badge/LeetCode-lalitchaudhrry-yellow?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
-  </a>
-  <a href="https://react-portfolio-sandy-one.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-green?style=for-the-badge&logo=vercel" alt="Portfolio"/>
-  </a>
+<p>
+<a href="https://main.d3p948y91p8xh8.amplifyapp.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+    <img src="assets/banner.webp" width="100%" alt="Lalit Chaudhary, Java full stack developer at HCLTech, Noida. A red railway coach floats in a blue sky with kites and clouds.">
+  </picture>
+</a>
 </p>
 
----
+I am a Java full stack developer at HCLTech in Noida. I build Spring Boot APIs, the SQL behind them and the React screens in front.
 
-###  About Me
-
-**Computer Science undergraduate (2022–26)** exploring the intersection of **AI and web applications** through the MERN stack and Java.  
-My journey comprises of **MERN stack** and **Java**, where I enjoy combining logic, design, and creativity to deliver meaningful digital experiences.
-
--  Currently exploring **Generative AI** integrations in full-stack apps  
--  Working on my **Smart Utility Dashboard** & **AI Chatbot** projects  
--  Goal: To write code that matters — blending **innovation and creativity** that make people’s lives simpler, smarter, and better. 
--  Reach out: **lc7906798@gmail.com**  
-- Based in: **India (NCR)**  
-
----
-
-###  Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,java,tailwind,git,github,vscode,postman,vercel,render" />
+<p>
+  <a href="https://main.d3p948y91p8xh8.amplifyapp.com"><img src="assets/button-portfolio.png" height="40" alt="Portfolio"></a>
+  <a href="https://main.d3p948y91p8xh8.amplifyapp.com/Lalit_Chaudhary_Resume.pdf"><img src="assets/button-resume.png" height="40" alt="Resume"></a>
+  <a href="https://linkedin.com/in/lalit-chaudhrry"><img src="assets/button-linkedin.png" height="40" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/lalitchaudhrry"><img src="assets/button-leetcode.png" height="40" alt="LeetCode"></a>
+  <a href="mailto:lc7906798@gmail.com"><img src="assets/button-email.png" height="40" alt="Email me"></a>
 </p>
 
-<p align="center">
-  <b>Languages:</b> JavaScript, Java,  
-  <br/>
-  <b>Frontend:</b> React.js, Vite, Tailwind CSS,  
-  <br/>
-  <b>Backend:</b> Node.js, Express.js, MongoDB, Mongoose, 
-  <br/>
-  <b>Dev Tools:</b> Git, GitHub, VS Code, Postman, Render, Vercel  
-</p>
+## Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://8xpjlf3dbb.execute-api.ap-southeast-2.amazonaws.com"><img src="assets/springbites.webp" width="100%" alt="SpringBites home page, a paper bag torn open to show a pizza"></a>
+      <p>A food ordering site with a menu, cart, orders and admin page. I built login and security in our team of three: JWT, BCrypt password hashing, and admin and user roles.</p>
+      <p><b>Built with</b> Java, Spring Boot, React, MySQL, Three.js</p>
+      <p><b><a href="https://8xpjlf3dbb.execute-api.ap-southeast-2.amazonaws.com">Open the site</a></b> or <a href="https://github.com/lalitchaudhrry/RetailOrderingWebsite">see the code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://student-management-frontend-chi-six.vercel.app"><img src="assets/student-management.webp" width="100%" alt="Student Management list page with search and filters, showing sample data"></a>
+      <p>A site for keeping student records: add, edit and delete them, or search by name, department and year. I built the REST API and the React site that uses it.</p>
+      <p><b>Built with</b> Java 17, Spring Boot, JPA, MySQL, React</p>
+      <p><b><a href="https://student-management-frontend-chi-six.vercel.app">Open the site</a></b> or see the <a href="https://github.com/lalitchaudhrry/studentManagementBackend">API code</a> and <a href="https://github.com/lalitchaudhrry/studentManagementFrontend">React code</a></p>
+    </td>
+  </tr>
+</table>
 
-###  Featured Projects
+<a href="https://main.d3p948y91p8xh8.amplifyapp.com"><img src="assets/portfolio.webp" width="100%" alt="My portfolio: a red train drives out of a giant old computer in a marigold field"></a>
 
-| Project | Description | Live | Code |
-|----------|--------------|------|------|
-| ** Full-Stack AI Chatbot** | MERN chatbot with JWT auth, persistent history, and Gemini API | [🌐 Demo](https://full-stack-ai-chatbot.vercel.app) | [💾 Repo](https://github.com/lalitchaudhrry/full-stack-AI-Chatbot) |
-| ** Smart Utility Tool Dashboard** | AI-powered utility app that chats, summarizes, translates, and emails | [🌐 Demo](https://smart-utility-tool-dashboard.vercel.app) | [💾 Repo](https://github.com/lalitchaudhrry/Smart-Utility-Tool-Dashboard) |
-| ** React Portfolio** | Animated, responsive personal website built with Framer Motion | [🌐 Demo](https://react-portfolio-sandy-one.vercel.app) | [💾 Repo](https://github.com/lalitchaudhrry/react-portfolio) |
+A train journey through my work, built with React and GSAP. **[Open the site](https://main.d3p948y91p8xh8.amplifyapp.com)** or [see the code](https://github.com/lalitchaudhrry/PortfolioUI)
 
->  *Each project includes both live deployment and backend hosting (Vercel + Render).*
+Earlier projects: [AI chatbot](https://github.com/lalitchaudhrry/full-stack-AI-Chatbot) ([live](https://full-stack-ai-chatbot.vercel.app)) and [Smart Utility Dashboard](https://github.com/lalitchaudhrry/Smart-Utility-Tool-Dashboard) ([live](https://smart-utility-tool-dashboard.vercel.app)), both with the MERN stack.
 
----
+<img src="assets/garland.webp" width="100%" alt="">
 
-###  Achievements & Highlights
+## What I work with
 
-- Solved **240+ coding problems** across **LeetCode** & **GeeksforGeeks**  
-- **Smart India Hackathon:** ranked *Top 12 / 130* on campus in 2023.  
-- Developed **AI-integrated full-stack projects** from scratch  
-- Regularly contribute to open-source and MERN starter templates  
+- **Backend:** Java, Spring Boot, Spring Security, Spring Data JPA (Hibernate), REST APIs, JWT, Maven
+- **Frontend and data:** React, JavaScript, Tailwind CSS, SQL, MySQL
+- **Tools:** Git, GitHub, Postman, Render, Vercel, Railway
+- **Fundamentals:** Data structures and algorithms, OOP, DBMS, operating systems, computer networks
 
----
+## How I got here
 
-###  GitHub Analytics
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/journey-still.webp">
+  <img src="assets/journey.webp" width="100%" alt="A train line with three stations. Aligarh: school, 2020 to 2022. Greater Noida: B.Tech CSE, 2022 to 2026. Noida: HCLTech, 2026 to now.">
+</picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lalitchaudhrry&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lalitchaudhrry&theme=tokyonight" alt="GitHub Streak" height="180"/>
-</p>
+## Outside work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalitchaudhrry&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
-### 🌱 What I’m Focusing On
-
-- Deepening my understanding of **system design & backend architecture**  
-- Implementing **AI assistants** inside web dashboards  
-- Refining my **portfolio aesthetics** using **Framer Motion & Tailwind**  
-- Exploring **Next.js** & **TypeScript** for production-grade projects  
-
----
-
-### Let’s Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/lalit-chaudhrry">
-    <img src="https://img.shields.io/badge/LinkedIn-Lalit%20Chaudhary-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:lc7906798@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-red?style=for-the-badge&logo=gmail"/>
-  </a>
-  <a href="https://react-portfolio-sandy-one.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-green?style=for-the-badge&logo=vercel"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lalitchaudhrry&color=blue&style=for-the-badge&label=Profile+Views"/>
-</p>
-
-<p align="center">
-  <i>“Code with intent, design with empathy, and build with curiosity.”</i>
-</p>
-
----
+- **Smart India Hackathon:** led my team to 12th of 130 teams at the campus round.
+- **500+ coding problems solved,** shared as a public [daily challenge](https://www.instagram.com/mahh_techlifeeee).
+- **Research paper:** co-authored and presented a paper on online exam proctoring at the ICRACS 2026 conference.
+- **Certificates:** [Java](https://drive.google.com/file/d/1i0BpU7dIPOTzUDPc0B2vFbXKebRRtznF/view) from GeeksforGeeks and [SQL (Basic)](https://drive.google.com/file/d/1lcU5roMGrfDlOqB2dfA45Nip7IoA_KTp/view) from HackerRank.
