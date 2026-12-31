@@ -36,6 +36,14 @@ I am a Java full stack developer at HCLTech in Noida. I build Spring Boot APIs, 
   </tr>
 </table>
 
+<a href="https://main.d2qtxgbkdh5sqo.amplifyapp.com"><img src="assets/campusfind.webp" width="100%" alt="CampusFind home page: Lost it? turns into Found it! over a campus with a clock tower"></a>
+
+A lost and found site for a campus. Report what you lost or found, and it scores the matches and tells you why they fit. Owners prove an item is theirs by answering a secret question.
+
+**Built with** Java 21, Spring Boot, MySQL, React, Three.js
+
+**[Open the site](https://main.d2qtxgbkdh5sqo.amplifyapp.com)** or [see the code](https://github.com/lalitchaudhrry/CampusFind)
+
 <a href="https://main.d3p948y91p8xh8.amplifyapp.com"><img src="assets/portfolio.webp" width="100%" alt="My portfolio: a red train drives out of a giant old computer in a marigold field"></a>
 
 A train journey through my work, built with React and GSAP. **[Open the site](https://main.d3p948y91p8xh8.amplifyapp.com)** or [see the code](https://github.com/lalitchaudhrry/PortfolioUI)
